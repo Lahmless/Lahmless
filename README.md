@@ -86,6 +86,11 @@
   <tbody>
     <tr>
       <td>2026.12</td>
+      <td><a href="https://github.com/Lahmless/hospital-oracle-lab">hospital-oracle-lab</a></td>
+      <td>병원 외래의 예약부터 일마감까지 Oracle SQL과 PL/SQL로 처리하는 DB</td>
+    </tr>
+    <tr>
+      <td>2026.12</td>
       <td><a href="https://github.com/Lahmless/fullstack-review">fullstack-review</a></td>
       <td>Java·Spring·SQL 코드를 한 줄씩 읽고 실행해 보는 복습용 웹페이지 (<a href="https://lahmless.github.io/fullstack-review/">바로 보기</a>)</td>
     </tr>
