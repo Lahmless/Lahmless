@@ -86,6 +86,11 @@
   <tbody>
     <tr>
       <td>2026.12</td>
+      <td><a href="https://github.com/Lahmless/linux-ops-lab">linux-ops-lab</a></td>
+      <td>리눅스 서버 4대를 구축하고, 장애를 일부러 내서 복구 시간을 재는 서버 운영 실습</td>
+    </tr>
+    <tr>
+      <td>2026.12</td>
       <td><a href="https://github.com/Lahmless/hospital-oracle-lab">hospital-oracle-lab</a></td>
       <td>병원 외래의 예약부터 일마감까지 Oracle SQL과 PL/SQL로 처리하는 DB</td>
     </tr>
